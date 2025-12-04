@@ -759,3 +759,246 @@ font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida San
 .social-icons{
   margin-left: 100px;
 }
+
+
+
+
+
+
+/* ---------------------- */
+/*  MOBILE  (max 576px)   */
+/* ---------------------- */
+@media (max-width: 576px) {
+
+  header {
+    flex-direction: column;
+    height: auto;
+    align-items: center;
+    padding: 10px;
+  }
+
+  header img {
+    margin: 0;
+    width: 45px;
+    height: 45px;
+  }
+
+  header h5 {
+    margin: 10px 0;
+    width: auto;
+  }
+
+  .appoint a {
+    margin: 10px 0;
+  }
+
+  nav {
+    margin-left: 0;
+  }
+
+  /* Main Section */
+  .main-page {
+    flex-direction: column;
+    height: auto;
+    width: 100%;
+    margin-left: 0;
+    padding: 15px;
+  }
+
+  .left-container,
+  .right-container {
+    width: 100%;
+    margin: 0;
+    text-align: center;
+  }
+
+  .left-container h1 {
+    font-size: 40px;
+    margin-left: 0;
+    height: auto;
+    padding: 5px;
+  }
+
+  .left-container p {
+    margin: 10px 0;
+  }
+
+  .right-img img {
+    width: 100%;
+    margin: 0;
+  }
+
+  /* Boxes inside left */
+  .left-details {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .left-main,
+  .second {
+    margin: 20px auto;
+    width: 80%;
+  }
+
+  /* Second Body */
+  .second-body {
+    flex-direction: column;
+    height: auto;
+    text-align: center;
+  }
+
+  .second-para p {
+    width: 100%;
+    font-size: 18px;
+  }
+
+  /* Multiple boxes in .under */
+  .under {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .div1,
+  .div2,
+  .div3,
+  .div4 {
+    width: 90%;
+    margin: 20px auto;
+  }
+
+  /* Image Grids */
+  .imagess img,
+  .imagesss img {
+    width: 90%;
+    margin: 10px auto;
+  }
+
+  /* Feedback boxes */
+  .feedback {
+    flex-direction: column;
+    height: auto;
+    align-items: center;
+  }
+
+  .sec1,
+  .sec2,
+  .sec3,
+  .sec4 {
+    width: 90%;
+    margin-bottom: 20px;
+  }
+
+  /* Footer */
+  .footer-container {
+    flex-direction: column;
+    height: auto;
+    padding: 20px;
+  }
+
+  .footer-links,
+  .footer-contact,
+  .social-icons {
+    margin-left: 0;
+    margin-top: 20px;
+  }
+}
+
+/* -------------------------- */
+/* TABLET (max-width: 768px)  */
+/* -------------------------- */
+@media (max-width: 768px) {
+
+  header h5 {
+    margin-right: 0;
+  }
+
+  .main-page {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .left-container,
+  .right-container {
+    width: 100%;
+  }
+
+  .right-img img {
+    width: 100%;
+  }
+
+  .second-body,
+  .under {
+    flex-direction: column;
+  }
+
+  .div1,
+  .div2,
+  .div3,
+  .div4 {
+    width: 80%;
+  }
+
+  .feedback {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .sec1,
+  .sec2,
+  .sec3,
+  .sec4 {
+    width: 45%;
+    margin: 10px;
+  }
+}
+
+/* ---------------------------------- */
+/* SMALL LAPTOP (max-width: 992px)    */
+/* ---------------------------------- */
+@media (max-width: 992px) {
+
+  .main-page {
+    width: 98%;
+    margin-left: 10px;
+  }
+
+  .left-container h1 {
+    font-size: 60px;
+  }
+
+  .left-main,
+  .second {
+    width: 200px;
+  }
+
+  .second-body {
+    gap: 20px;
+  }
+
+  .imagess img,
+  .imagesss img {
+    width: 240px;
+  }
+}
+
+/* ---------------------------------- */
+/* LARGE SCREENS (max-width: 1200px)  */
+/* ---------------------------------- */
+@media (max-width: 1200px) {
+
+  header h5 {
+    margin-right: 300px;
+  }
+
+  .right-img img {
+    width: 450px;
+  }
+
+  .second-para p {
+    width: 450px;
+  }
+
+  .experts h3 {
+    font-size: 40px;
+  }
+}
